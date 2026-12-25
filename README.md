@@ -51,3 +51,4 @@ produkcijska adresa projekta. Kad se sadržaj promijeni, ažurirati `AZURIRANO` 
 - **Tekstovi stranica tretmana** — Sanja ih treba pročitati i odobriti prije objave (`src/content/stranice.ts`).
 - **Google profil tvrtke i recenzije** — vidi `docs/seo-upute.md`.
 - **Resend** — račun, verificirana domena i adresa pošiljatelja (`UPIT_EMAIL_FROM`).
+test
