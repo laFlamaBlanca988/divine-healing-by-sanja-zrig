@@ -268,7 +268,7 @@
           "opcije": [
             {
               "trajanjeMin": 60,
-              "cijenaEur": 75,
+              "cijenaEur": 62,
               "sidrenaCijenaEur": 75
             }
           ],
@@ -285,7 +285,7 @@
           "opcije": [
             {
               "trajanjeMin": 30,
-              "cijenaEur": 40,
+              "cijenaEur": 35,
               "sidrenaCijenaEur": 40
             }
           ],
@@ -302,7 +302,7 @@
           "opcije": [
             {
               "trajanjeMin": 45,
-              "cijenaEur": 40,
+              "cijenaEur": 44,
               "sidrenaCijenaEur": 40
             }
           ],
@@ -319,7 +319,7 @@
           "opcije": [
             {
               "trajanjeMin": 30,
-              "cijenaEur": 40,
+              "cijenaEur": 35,
               "sidrenaCijenaEur": 40
             }
           ],
@@ -336,7 +336,7 @@
           "opcije": [
             {
               "trajanjeMin": 60,
-              "cijenaEur": 40,
+              "cijenaEur": 44,
               "sidrenaCijenaEur": 40
             }
           ],
